@@ -37,10 +37,19 @@ My branches:
 - Git
 - GitHub
 
+## Performance Audit
+
+Lighthouse audit results from the final team deployment environment:
+
+Performance: 82  
+Accessibility: 80  
+Best Practices: 96  
+SEO: 82
+
 ## Live Demo
 
 https://ulaskarakas.github.io/goit-html-css-project/
-Main repo link: https://github.com/ulaskarakas/goit-html-css-project
+- Main repo link: https://github.com/ulaskarakas/goit-html-css-project
 
 ## Notes
 
